@@ -1,0 +1,3151 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="--text-primary:#2d3d38; --color-accent:#6E8B83; --accent-light:#e8efed; --bg-alt:#f2f5f4; --bg-secondary:#f2f5f4; --hero-gradient-a:#c8d8d3; --hero-gradient-b:#a0b8b0;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>南头古城历史文化街区保护更新</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <style>
+/* ============================================
+           PPT Web Template - 变体系统增强版
+           ============================================ */
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg-primary: #FFFFFF;
+            --bg-secondary: var(--bg-alt, #F8F9FA);
+            --bg-tertiary: #F0F2F5;
+            --text-primary: var(--text-primary, #1A1A1A);
+            --text-secondary: #5A6068;
+            --text-tertiary: #8C939A;
+            --accent: var(--color-accent, #457b9d);
+            --accent-light: var(--accent-light, rgba(69, 123, 157, 0.1));
+            --accent-dark: #1a252f;
+            --border: #E8EAED;
+            --success: #27AE60;
+            --warning: #F39C12;
+            --danger: #E74C3C;
+            
+            --font-title: "Noto Serif SC", "Source Han Serif SC", serif;
+            --font-body: "Noto Sans SC", "Source Han Sans SC", sans-serif;
+            --font-english: "Inter", "Helvetica Neue", sans-serif;
+            
+            --slide-width: 1280px;
+            --slide-height: 720px;
+            --slide-padding: 48px 56px;
+        }
+
+
+        body {
+            font-family: var(--font-body);
+            background: #1a1a1a;
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        .slides-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+            gap: 40px;
+        }
+
+        .slide {
+            width: 1280px;
+            height: 720px;
+            margin: 40px auto;
+            background: var(--bg-primary);
+            border-radius: 8px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            overflow: hidden;
+            position: relative;
+            page-break-after: always;
+        }
+
+        .slide-inner {
+            width: 100%;
+            height: 100%;
+            padding: 48px 56px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* .slide-inner 已在上方定义，此处添加内部布局 */
+        .slide-inner-content {
+            width: 100%;
+            height: 100%;
+            padding: var(--slide-padding);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ===== Typography ===== */
+        .title-hero { font-family: var(--font-title); font-size: 72px; font-weight: 700; line-height: 1.2; color: var(--text-primary); }
+        .title-section { font-family: var(--font-title); font-size: 56px; font-weight: 700; line-height: 1.3; }
+        .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+        .title-page::after { content: ''; position: absolute; bottom: 0; left: 0; width: 48px; height: 4px; background: var(--accent); border-radius: 2px; }
+        .subtitle { font-family: var(--font-english); font-size: 18px; font-weight: 300; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-secondary); }
+        .number-large { font-family: var(--font-english); font-size: 180px; font-weight: 700; color: var(--accent); opacity: 0.15; line-height: 1; }
+        .highlight { color: var(--accent); font-weight: 500; }
+        .slide-number { position: absolute; bottom: 24px; right: 32px; font-family: var(--font-english); font-size: 13px; color: var(--text-tertiary); }
+        .body-text { font-size: 16px; line-height: 1.8; color: var(--text-secondary); }
+
+        /* ===== 封面 (hero-gradient) ===== */
+        .slide-cover { 
+            background: linear-gradient(135deg, var(--hero-gradient-a, #cddbe6) 0%, var(--hero-gradient-b, #a8c4d8) 100%); 
+        }
+        .slide-cover .slide-inner { justify-content: center; align-items: center; text-align: center; padding-top: 80px; }
+        .slide-cover .cover-badge { 
+            display: inline-block; 
+            background: var(--accent); 
+            color: white; 
+            padding: 12px 32px; 
+            font-size: 16px; 
+            letter-spacing: 0.1em;
+            margin-bottom: 40px;
+            border-radius: 4px;
+        }
+        .slide-cover .meta { position: absolute; bottom: 80px; font-size: 18px; color: var(--text-secondary); }
+        .slide-cover .meta-line { display: flex; gap: 40px; justify-content: center; margin-top: 60px; font-size: 16px; color: var(--text-secondary); }
+        .slide-cover .cover-subtitle { font-family: var(--font-title); font-size: 28px; color: var(--text-secondary); margin-top: 24px; font-weight: 300; }
+
+        /* ===== 目录 ===== */
+        .slide-toc .slide-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 60px; padding: 48px 56px; }
+        .toc-left { display: flex; flex-direction: column; justify-content: center; }
+        .toc-title { font-family: var(--font-title); font-size: 48px; font-weight: 700; }
+        .toc-subtitle { font-size: 18px; color: var(--text-secondary); margin-top: 16px; font-family: var(--font-english); letter-spacing: 0.1em; }
+        .toc-list { display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+        .toc-item { display: flex; align-items: center; gap: 24px; padding: 14px 0; border-bottom: 1px solid var(--border); transition: all 0.2s; }
+        .toc-item:hover { border-bottom-color: var(--accent); }
+        .toc-number { font-family: var(--font-english); font-size: 28px; font-weight: 700; color: var(--accent); width: 60px; }
+        .toc-text { font-size: 20px; }
+        .toc-en { font-family: var(--font-english); font-size: 12px; color: var(--text-tertiary); letter-spacing: 0.1em; margin-left: auto; }
+
+        /* ===== 章节页 ===== */
+        .slide-section { background: var(--bg-secondary); }
+        .slide-section .slide-inner { justify-content: center; padding-left: 80px; }
+        .slide-section .number-large { position: absolute; right: 80px; bottom: 60px; }
+        .slide-section .section-en { font-family: var(--font-english); font-size: 20px; font-weight: 300; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-secondary); margin-top: 20px; }
+
+        /* ===== 双栏布局 (3:2) ===== */
+        .two-col { display: grid; grid-template-columns: 2fr 3fr; gap: 30px; flex: 1; align-items: stretch; }
+        .two-col-text { display: flex; flex-direction: column; justify-content: center; }
+        .two-col-visual { display: flex; flex-direction: column; gap: 20px; justify-content: center; }
+        .two-col-visual .image-placeholder { min-height: auto;
+    aspect-ratio: 16 / 9; }
+
+        /* ===== 卡片 (card-topaccent 顶部色条) ===== */
+        .card {
+            background: var(--bg-primary);
+            border-radius: 12px;
+            padding: 32px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: all 0.3s;
+        }
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--accent);
+        }
+        .card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.08); transform: translateY(-2px); }
+
+        /* ===== 内容列表（two-col 内结构化条目） ===== */
+        .content-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            justify-content: center;
+            flex: 1;
+        }
+        .content-item {
+            padding: 18px 20px;
+            background: var(--bg-primary);
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .content-item .item-tag {
+            font-size: 13px;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .content-item h4 {
+            font-size: 17px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--text-primary);
+        }
+        .content-item p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* ===== 策略模块 ===== */
+        .strategy-module { display: flex; align-items: flex-start; gap: 14px; padding: 0 12px; flex: 1; min-height: 0; }
+        .strategy-module:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+        .strategy-number { font-size: 22px; font-family: var(--font-english); color: var(--accent); font-weight: 700; min-width: 32px; flex-shrink: 0; line-height: 1.3; }
+        .strategy-text { flex: 1; min-width: 0; }
+        .strategy-text h4 { font-size: 16px; margin-bottom: 3px; }
+        .strategy-text p { font-size: 13px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .two-col-text { min-height: 0; overflow: hidden; }
+
+        /* ===== 指标卡片 (metric-tinted 浅强调色底) ===== */
+        .data-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+        .data-item { position: relative; }
+        .data-item:hover { transform: scale(1.02); }
+        .data-value { font-family: var(--font-english); font-size: 56px; font-weight: 700; color: var(--accent); line-height: 1; margin-bottom: 8px; }
+        .data-unit { font-size: 20px; font-weight: 400; color: var(--accent); }
+        .data-label { font-size: 16px; color: var(--text-secondary); margin-top: 8px; }
+
+        .data-grid-6 { grid-template-columns: repeat(6, 1fr); }
+        .data-grid-6 .data-value { font-size: 36px; }
+        .data-grid-6 .data-item { position: relative; }
+
+        /* ===== 观点页 ===== */
+        .slide-statement .slide-inner { justify-content: center; align-items: center; text-align: center; padding: 0; }
+        .slide-statement .quote-banner { background: var(--accent); width: 100%; padding: 56px 120px; display: flex; flex-direction: column; align-items: center; }
+        .slide-statement .quote-mark { font-size: 72px; color: white; opacity: 0.85; line-height: 0.6; margin-bottom: 28px; }
+        .slide-statement .quote { font-family: var(--font-title); font-size: 48px; font-weight: 300; line-height: 1.7; color: white; max-width: 1000px; }
+
+        /* ===== 功能分区摘要卡 ===== */
+        .zone-summary-card { background: var(--accent-light); border-radius: 12px; padding: 14px 18px; overflow: hidden; }
+        .zone-para { font-size: 12px; line-height: 1.6; color: var(--text-primary); margin-bottom: 6px; }
+        .zone-para:last-child { margin-bottom: 0; }
+        .zone-para strong { color: var(--accent); font-weight: 600; }
+
+        /* ===== 功能分区卡片网格 ===== */
+        .zone-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; flex: 1; min-height: 0; }
+        .zone-card { background: var(--accent); border-radius: 8px; padding: 12px 16px; display: flex; flex-direction: column; justify-content: center; gap: 4px; }
+        .zone-card-label { font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.9); line-height: 1.3; }
+        .zone-card-value { font-family: var(--font-english); font-size: 22px; font-weight: 600; color: white; line-height: 1.2; }
+        .zone-card:has(.zone-card-label:empty):has(.zone-card-value:empty) { display: none; }
+
+        /* ===== 总结条（标题下方核心观点/结论） ===== */
+        .summary-bar { margin-bottom: 8px; }
+        .summary-bar p { font-size: 14px;
+  line-height: 1.5; }
+        .summary-bar strong {
+            color: var(--accent);
+        }
+
+        /* ===== 占位图 (ph-gradient 渐变底+虚线框) ===== */
+        .image-placeholder {
+            background: linear-gradient(135deg, var(--hero-gradient-a) 0%, var(--hero-gradient-b) 100%);
+            border: 2px dashed rgba(255,255,255,0.5);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            min-height: 300px;
+            flex: 1;
+            position: relative;
+            overflow: hidden;
+        }
+        .image-placeholder::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+            animation: shimmer 3s infinite;
+        }
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .placeholder-icon { font-size: 48px; margin-bottom: 16px; filter: grayscale(0.3); position: relative; z-index: 1; }
+        .placeholder-label { color: var(--text-primary); font-size: 18px; font-weight: 500; margin-bottom: 8px; position: relative; z-index: 1; }
+        .placeholder-hint { color: var(--text-secondary); font-size: 13px; text-align: center; max-width: 280px; line-height: 1.6; position: relative; z-index: 1; }
+
+        .image-placeholder-alt { background: linear-gradient(135deg, #34495E 0%, #2C3E50 100%); }
+        .image-placeholder-alt .placeholder-label { color: rgba(255,255,255,0.9); }
+        .image-placeholder-alt .placeholder-hint { color: rgba(255,255,255,0.6); }
+
+        /* ===== ECharts 容器 ===== */
+        .chart-container { 
+            width: 100%; 
+            height: 100%; 
+            min-height: 400px; 
+            border-radius: 12px; 
+            background: var(--bg-primary);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        /* ===== 时间轴（带图版） ===== */
+        .timeline { display: flex; gap: 24px; flex: 1; }
+        .timeline-item { flex: 1; display: flex; flex-direction: column; position: relative; }
+        .timeline-year { font-family: var(--font-english); font-size: 28px; font-weight: 700; color: var(--accent); margin-bottom: 12px; }
+        .timeline-dot-wrapper { display: flex; align-items: center; margin-bottom: 12px; position: relative; }
+        .timeline-dot { width: 14px; height: 14px; background: var(--accent); border-radius: 50%; flex-shrink: 0; border: 3px solid var(--bg-secondary); box-shadow: 0 0 0 2px var(--accent); position: relative; z-index: 2; }
+        .timeline-line { flex: 1; height: 3px; background: var(--accent); margin-left: -1px; margin-right: -24px; } /* margin-right 负值覆盖 gap */
+        .timeline-item:last-child .timeline-line { margin-right: 0; } /* 最后一个节点的线延伸到卡片边缘 */
+        .timeline-content { font-size: 15px; line-height: 1.7; color: var(--text-secondary); margin-bottom: 16px; }
+        .timeline-image { flex: 1; min-height: 160px; }
+
+        /* ===== 案例三列 ===== */
+        .compare-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; flex: 1; align-items: stretch; }
+        .compare-item { display: grid; grid-template-rows: 280px auto auto 1fr; } /* 固定图片高度，文字区自适应，描述区弹性填充 */
+        .compare-image { height: 280px; margin-bottom: 20px; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+        .compare-name { font-family: var(--font-title); font-size: 24px; font-weight: 500; margin-bottom: 6px; }
+        .compare-location { font-size: 14px; color: var(--text-secondary); margin-bottom: 10px; }
+        .compare-desc { font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+
+        /* ===== 方法论卡片 ===== */
+        .method-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; flex: 1; align-items: stretch; }
+        .method-item { 
+            background: var(--bg-primary); 
+            border-radius: 16px; 
+            padding: 36px; 
+            position: relative;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        .method-item::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--accent); border-radius: 16px 16px 0 0; }
+        .method-item:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.08); transform: translateY(-4px); }
+        .method-number { font-family: var(--font-english); font-size: 48px; font-weight: 700; color: var(--accent); opacity: 0.15; position: absolute; right: 24px; top: 20px; }
+        .method-title { font-size: 22px; font-weight: 500; margin-bottom: 16px; color: var(--accent); }
+        .method-content { font-size: 16px; line-height: 1.9; color: var(--text-secondary); flex: 1; } /* flex:1 让内容区弹性填充 */
+        .method-tag { display: inline-block; background: var(--accent-light); color: var(--accent); padding: 4px 12px; font-size: 13px; border-radius: 4px; margin-bottom: 12px; }
+        .method-item .image-placeholder { margin-top: auto; } /* 占位符推到底部对齐 */
+
+        /* ===== 三期实施 ===== */
+        .phases-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; flex: 1; }
+        .phase-item { 
+            background: var(--bg-primary); 
+            border-radius: 16px; 
+            padding: 40px; 
+            position: relative; 
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: all 0.3s;
+        }
+        .phase-item::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; background: var(--accent); }
+        .phase-item:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        .phase-number { font-family: var(--font-english); font-size: 64px; font-weight: 700; color: var(--accent); opacity: 0.08; position: absolute; right: 20px; top: 20px; }
+        .phase-stage { display: inline-block; background: var(--accent); color: white; padding: 6px 16px; font-size: 14px; border-radius: 4px; margin-bottom: 16px; }
+        .phase-title { font-family: var(--font-title); font-size: 28px; font-weight: 500; margin-bottom: 8px; }
+        .phase-time { font-family: var(--font-english); font-size: 14px; color: var(--accent); margin-bottom: 20px; }
+        .phase-content { font-size: 16px; line-height: 2; color: var(--text-secondary); }
+
+        /* ===== 痛点卡片 ===== */
+        .pain-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; }
+        .pain-item { 
+            background: var(--bg-primary); 
+            border-radius: 16px; 
+            padding: 28px; 
+            text-align: center; 
+            border-left: 4px solid var(--danger);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            transition: all 0.2s;
+        }
+        .pain-item:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+        .pain-icon { font-size: 36px; margin-bottom: 12px; }
+        .pain-title { font-size: 18px; font-weight: 500; margin-bottom: 8px; }
+        .pain-desc { font-size: 13px; color: var(--text-secondary); line-height: 1.6; }
+
+        /* ===== 全屏占位图 ===== */
+        .slide-fullimage { position: relative; }
+        .slide-fullimage .image-bg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; background: linear-gradient(135deg, var(--hero-gradient-a) 0%, var(--hero-gradient-b) 100%); }
+        .slide-fullimage .slide-inner { position: relative; z-index: 1; justify-content: flex-end; }
+        .slide-fullimage .image-title { font-family: var(--font-title); font-size: 42px; font-weight: 500; margin-bottom: 12px; color: var(--text-primary); }
+        .slide-fullimage .image-desc { font-size: 20px; line-height: 1.6; max-width: 800px; color: var(--text-secondary); }
+
+        /* ===== 双图对比 ===== */
+        .slide-compare-images { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; height: 100%; }
+        .compare-side { position: relative; display: flex; flex-direction: column; }
+        .compare-side-image { flex: 1; display: flex; align-items: center; justify-content: center; flex-direction: column; padding: 40px; }
+        .compare-side-label { position: absolute; top: 30px; left: 30px; background: rgba(0,0,0,0.7); color: white; padding: 8px 20px; font-size: 18px; font-weight: 500; border-radius: 4px; }
+        .compare-side-caption { position: absolute; bottom: 30px; left: 30px; right: 30px; color: white; font-size: 16px; text-shadow: 0 1px 4px rgba(0,0,0,0.5); }
+
+        /* ===== 系统三栏 ===== */
+        .system-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; flex: 1; }
+        .system-item { display: flex; flex-direction: column; }
+        .system-header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 2px solid var(--accent); }
+        .system-icon { font-size: 32px; }
+        .system-title { font-family: var(--font-title); font-size: 28px; font-weight: 500; }
+        .system-content { font-size: 17px; line-height: 2.2; color: var(--text-secondary); flex: 1; }
+        .system-placeholder { margin-top: 20px; }
+        .system-placeholder .image-placeholder { min-height: 180px; }
+
+        /* ===== 结束页 ===== */
+        .slide-end { background: linear-gradient(135deg, var(--hero-gradient-a) 0%, var(--hero-gradient-b) 100%); }
+        .slide-end .slide-inner { justify-content: center; align-items: center; text-align: center; }
+        .slide-end .thanks { font-family: var(--font-english); font-size: 80px; font-weight: 200; letter-spacing: 0.25em; color: var(--text-tertiary); margin-bottom: 40px; }
+        .slide-end .vision { font-family: var(--font-title); font-size: 36px; color: var(--text-primary); max-width: 1000px; line-height: 1.8; }
+        .slide-end .end-line { width: 80px; height: 3px; background: var(--accent); margin-top: 60px; }
+
+        /* ===== 响应式缩放：当视口窄于 slide 原始宽度时自动缩小 ===== */
+        @media (max-width: 1360px) {
+            .slide {
+                zoom: calc((100vw - 80px) / 1280);
+            }
+        }
+
+        /* ===== 打印 ===== */
+        @media print {
+            body { background: white; }
+            .slides-container { padding: 0; gap: 0; }
+            .slide { transform: none !important; margin: 0 !important; box-shadow: none; page-break-after: always; zoom: 1 !important; }
+        }
+
+
+        /* ===== p34 goals-layout（运营机制页） ===== */
+        .goals-layout { display: flex; gap: 40px; flex: 1; min-height: 0; }
+        .goals-left { width: 55%; display: flex; flex-direction: column; gap: 16px; min-height: 0; }
+        .goals-right { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+        .goals-vision { background: var(--accent-light); border-radius: 12px; padding: 16px 20px; font-size: 14px; color: var(--text-primary); line-height: 1.7; border-left: 4px solid var(--accent); }
+        .goals-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; flex: 1; }
+        .goal-item { background: var(--accent-light); border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; justify-content: center; }
+        .goal-value { font-family: var(--font-english); font-size: 26px; font-weight: 700; color: var(--accent); line-height: 1.2; }
+        .goal-unit { font-size: 13px; color: var(--accent); }
+        .goal-label { font-size: 13px; color: var(--text-secondary); margin-top: 4px; }
+
+        /* ===== skeleton: overrides for specific slide types ===== */
+        .slide-compare-images .slide-number {
+            position: absolute;
+            bottom: 40px;
+            right: 60px;
+            z-index: 2;
+        }
+        .slide-cover.has-cover-bg .slide-inner { padding-bottom: 80px; }
+        .slide-strategy-img .strategy-item { position: relative; }
+        .slide-quad-image { position: relative; display: block !important; }
+        .slide-quad-image > .slide-inner {
+            display: grid !important;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 4px;
+            padding: 0 !important;
+        }
+        .slide-compare-images { display: block !important; height: 720px; }
+        .slide-compare-images > .slide-inner {
+            display: grid !important;
+            grid-template-columns: 1fr 1fr;
+            gap: 4px;
+            height: 100%;
+            width: 100%;
+            padding: 0 !important;
+        }
+        .slide-vision .vision-bg { z-index: 0; }
+        .slide-vision .vision-quote, .slide-vision .vision-source { position: relative; z-index: 1; }
+
+
+/* ============================================
+   PPT Web Template - 页面类型组件库
+   共 20 种页面类型
+   ============================================ */
+
+/* ============================================
+   1. 案例分析页 - 左图右文
+   ============================================ */
+.slide-case-lr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.slide-case-lr .case-image {
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    position: relative;
+    border-radius: 0;
+    border: none;
+}
+
+.slide-case-lr .case-image::after {
+    content: attr(data-caption);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 30px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    color: white;
+    font-size: 18px;
+}
+
+.slide-case-lr .case-content,
+.slide-case-rl .case-content {
+    padding: 32px 40px 48px;
+    display: flex;
+    flex-direction: column;
+}
+.case-content-spacer { flex: 1; }
+
+.slide-case-lr .case-tag,
+.slide-case-rl .case-tag {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    padding: 6px 14px;
+    font-size: 13px;
+    margin-bottom: 16px;
+    align-self: flex-start;
+}
+
+.slide-case-lr .case-title,
+.slide-case-rl .case-title {
+    font-family: var(--font-title);
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.slide-case-lr .case-subtitle,
+.slide-case-rl .case-subtitle {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.slide-case-lr .case-stats,
+.slide-case-rl .case-stats {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 20px;
+}
+
+.slide-case-lr .stat-item,
+.slide-case-rl .stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-case-lr .stat-value,
+.slide-case-rl .stat-value {
+    font-family: var(--font-english);
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+.slide-case-lr .stat-label,
+.slide-case-rl .stat-label {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.slide-case-lr .case-desc,
+.slide-case-rl .case-desc {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+.case-body { display: flex; flex-direction: column; gap: 8px; flex: 1; overflow: hidden; }
+.case-para { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; line-height: 1.7; color: var(--text-secondary); }
+.case-para p { margin: 0; }
+.para-label { flex-shrink: 0; background: var(--accent); color: white; font-size: 11px; padding: 2px 6px; border-radius: 2px; margin-top: 3px; white-space: nowrap; }
+
+/* ============================================
+   2. 案例分析页 - 右图左文
+   ============================================ */
+.slide-case-rl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.slide-case-rl .case-content {
+    order: 1;
+}
+
+.slide-case-rl .case-image {
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    order: 2;
+    border-radius: 0;
+    border: none;
+}
+
+/* ============================================
+   3. 多案例对比页 - 双列
+   ============================================ */
+.slide-case-compare {
+    padding: var(--slide-padding);
+}
+
+.slide-case-compare .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-case-compare .compare-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    flex: 1;
+}
+
+.slide-case-compare .compare-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-case-compare .compare-image {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    margin-bottom: 24px;
+}
+
+.slide-case-compare .compare-name {
+    font-family: var(--font-title);
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.slide-case-compare .compare-location {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+}
+
+.slide-case-compare .compare-desc {
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   4. 多案例对比页 - 三列
+   ============================================ */
+.slide-case-triple .compare-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.slide-case-triple .compare-image {
+    height: 320px;
+}
+
+.slide-case-triple .compare-name {
+    font-size: 26px;
+}
+
+/* ============================================
+   5. 图文混排 - 大图上文下
+   ============================================ */
+.slide-image-top {
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-image-top .image-area {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    min-height: 60%;
+}
+
+.slide-image-top .text-area {
+    padding: 40px var(--slide-padding);
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.slide-image-top .text-title {
+    font-family: var(--font-title);
+    font-size: 36px;
+    font-weight: 500;
+    flex-shrink: 0;
+    max-width: 400px;
+}
+
+.slide-image-top .text-desc {
+    font-size: 20px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   6. 图文混排 - 大图下文上
+   ============================================ */
+.slide-image-bottom {
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-image-bottom .text-area {
+    padding: 40px var(--slide-padding);
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.slide-image-bottom .image-area {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+}
+
+/* ============================================
+   7. 全屏大图 + 底部文字
+   ============================================ */
+.slide-fullimage {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.slide-fullimage::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 50%);
+}
+
+.slide-fullimage .slide-inner {
+    position: relative;
+    z-index: 1;
+    justify-content: flex-end;
+    color: white;
+}
+
+.slide-fullimage .image-title {
+    font-family: var(--font-title);
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 16px;
+}
+
+.slide-fullimage .image-desc {
+    font-size: 22px;
+    line-height: 1.6;
+    max-width: 800px;
+    opacity: 0.9;
+}
+
+/* ============================================
+   8. 全屏大图 + 居中标题
+   ============================================ */
+.slide-fullimage-center::before {
+    background: rgba(0,0,0,0.5);
+}
+
+.slide-fullimage-center .slide-inner {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.slide-fullimage-center .image-title {
+    font-size: 72px;
+    margin-bottom: 24px;
+}
+
+/* ============================================
+   9. 双图并列
+   ============================================ */
+.slide-double-image {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.slide-double-image .image-left,
+.slide-double-image .image-right {
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    position: relative;
+}
+
+.slide-double-image .image-caption {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    right: 30px;
+    color: white;
+    font-size: 20px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* ============================================
+   10. 四图网格
+   ============================================ */
+.slide-quad-image {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 4px;
+    padding: 0;
+}
+
+.slide-quad-image .quad-item {
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    position: relative;
+}
+
+.slide-quad-image .quad-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    font-size: 18px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+/* ============================================
+   11. 时间轴页
+   ============================================ */
+.slide-timeline .slide-inner {
+    padding-top: 100px;
+}
+
+.slide-timeline .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-timeline .timeline {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding-top: 40px;
+}
+
+.slide-timeline .timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 100px;
+    right: 100px;
+    height: 4px;
+    background: var(--accent);
+}
+
+.slide-timeline .timeline-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+    text-align: center;
+}
+
+.slide-timeline .timeline-dot {
+    width: 20px;
+    height: 20px;
+    background: var(--accent);
+    border-radius: 50%;
+    position: relative;
+    top: -48px;
+    margin-bottom: -28px;
+}
+
+.slide-timeline .timeline-year {
+    font-family: var(--font-english);
+    font-size: 36px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+.slide-timeline .timeline-title {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.slide-timeline .timeline-desc {
+    font-size: 18px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* ============================================
+   12. 数据可视化页
+   ============================================ */
+.slide-data .slide-inner {
+    padding-top: 100px;
+}
+
+.slide-data .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-data .data-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    flex: 1;
+    align-items: center;
+}
+
+.slide-data .data-item { position: relative; }
+
+.slide-data .data-value {
+    font-family: var(--font-english);
+    font-size: 72px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 16px;
+}
+
+.slide-data .data-unit {
+    font-size: 24px;
+    color: var(--accent);
+    margin-left: 4px;
+}
+
+.slide-data .data-label {
+    font-size: 22px;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   13. 六项数据页（2行3列）
+   ============================================ */
+.slide-data-6 .data-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+
+/* ============================================
+   14. 流程图页 - 横向
+   ============================================ */
+.slide-process .slide-inner {
+    padding-top: 100px;
+}
+
+.slide-process .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-process .process-flow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex: 1;
+}
+
+.slide-process .process-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    text-align: center;
+}
+
+.slide-process .step-number {
+    width: 80px;
+    height: 80px;
+    background: var(--accent);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-english);
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.slide-process .step-title {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.slide-process .step-desc {
+    font-size: 18px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.slide-process .process-arrow {
+    font-size: 48px;
+    color: var(--accent);
+    margin-top: 16px;
+    opacity: 0.5;
+}
+
+/* ============================================
+   15. 对比页 - 左右对比
+   ============================================ */
+.slide-versus {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+}
+
+.slide-versus .versus-left,
+.slide-versus .versus-right {
+    padding: var(--slide-padding);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slide-versus .versus-left {
+    background: var(--bg-secondary);
+    text-align: right;
+}
+
+.slide-versus .versus-divider {
+    width: 4px;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-versus .versus-vs {
+    width: 80px;
+    height: 80px;
+    background: var(--accent);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-english);
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.slide-versus .versus-title {
+    font-family: var(--font-title);
+    font-size: 42px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.slide-versus .versus-points {
+    font-size: 22px;
+    line-height: 2;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   16. 引用/金句页 - 带作者头像
+   ============================================ */
+.slide-quote-author .slide-inner {
+    justify-content: center;
+    align-items: center;
+    padding: 120px;
+}
+
+.slide-quote-author .quote-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+    max-width: 1400px;
+}
+
+.slide-quote-author .author-avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    flex-shrink: 0;
+}
+
+.slide-quote-author .quote-text {
+    font-family: var(--font-title);
+    font-size: 42px;
+    font-weight: 300;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.slide-quote-author .quote-text::before {
+    content: '"';
+    color: var(--accent);
+    opacity: 0.3;
+}
+
+.slide-quote-author .author-name {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.slide-quote-author .author-title {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-top: 8px;
+}
+
+/* ============================================
+   17. 团队介绍页
+   ============================================ */
+.slide-team .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-team .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-team .team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.slide-team .team-member {
+    text-align: center;
+}
+
+.slide-team .member-photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    margin: 0 auto 24px;
+}
+
+.slide-team .member-name {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.slide-team .member-role {
+    font-size: 18px;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   18. 目录页 - 带数字
+   ============================================ */
+.slide-toc .slide-inner {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 80px;
+}
+
+.slide-toc .toc-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slide-toc .toc-title {
+    font-family: var(--font-title);
+    font-size: 56px;
+    font-weight: 500;
+}
+
+.slide-toc .toc-subtitle {
+    font-size: 20px;
+    color: var(--text-secondary);
+    margin-top: 16px;
+}
+
+.slide-toc .toc-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+
+.slide-toc .toc-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 14px 0;
+}
+
+.slide-toc .toc-number {
+    font-family: var(--font-english);
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--accent);
+    width: 60px;
+}
+
+.slide-toc .toc-text {
+    font-size: 20px;
+}
+
+/* ============================================
+   19. SWOT 分析页
+   ============================================ */
+.slide-swot .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-swot .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-swot .swot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+    flex: 1;
+}
+
+.slide-swot .swot-item {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-swot .swot-s { background: #E8F5E9; }
+.slide-swot .swot-w { background: #FFEBEE; }
+.slide-swot .swot-o { background: #E3F2FD; }
+.slide-swot .swot-t { background: #FFF3E0; }
+
+.slide-swot .swot-label {
+    font-family: var(--font-english);
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.slide-swot .swot-s .swot-label { color: #2E7D32; }
+.slide-swot .swot-w .swot-label { color: #C62828; }
+.slide-swot .swot-o .swot-label { color: #1565C0; }
+.slide-swot .swot-t .swot-label { color: #EF6C00; }
+
+.slide-swot .swot-content {
+    font-size: 20px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   20. 联系方式页
+   ============================================ */
+.slide-contact .slide-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.slide-contact .contact-left {
+    background: var(--accent);
+    padding: var(--slide-padding);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+
+.slide-contact .contact-title {
+    font-family: var(--font-title);
+    font-size: 56px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.slide-contact .contact-subtitle {
+    font-size: 24px;
+    opacity: 0.9;
+}
+
+.slide-contact .contact-right {
+    padding: var(--slide-padding);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 32px;
+}
+
+.slide-contact .contact-item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.slide-contact .contact-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--accent-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.slide-contact .contact-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-contact .contact-label {
+    font-size: 16px;
+    color: var(--text-secondary);
+    margin-bottom: 4px;
+}
+
+.slide-contact .contact-value {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+/* ============================================
+   21. 时间轴页 - 带图版（每个节点配图）
+   ============================================ */
+.slide-timeline-img .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-timeline-img .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-timeline-img .timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    flex: 1;
+}
+
+.slide-timeline-img .timeline-item {
+    display: flex;
+    flex-direction: column;
+    background: var(--bg-primary);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: all 0.3s;
+}
+
+.slide-timeline-img .timeline-item:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transform: translateY(-4px);
+}
+
+.slide-timeline-img .timeline-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.slide-timeline-img .timeline-content {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-timeline-img .timeline-year {
+    font-family: var(--font-english);
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 8px;
+}
+
+.slide-timeline-img .timeline-title {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.slide-timeline-img .timeline-desc {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    flex: 1;
+}
+
+/* ============================================
+   22. 核心痛点页 - 带图版（每个痛点配图）
+   ============================================ */
+.slide-pain-img .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-pain-img .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-pain-img .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    flex: 1;
+}
+
+.slide-pain-img .pain-item {
+    background: var(--bg-primary);
+    border-radius: 12px;
+    overflow: hidden;
+    border-left: 4px solid var(--danger);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-pain-img .pain-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.slide-pain-img .pain-image {
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.slide-pain-img .pain-content {
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+.slide-pain-img .pain-icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.slide-pain-img .pain-title {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.slide-pain-img .pain-desc {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* ============================================
+   23. 策略迁移页 - 带图版（每个策略配图）
+   ============================================ */
+.slide-strategy-img .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-strategy-img .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-strategy-img .strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    flex: 1;
+}
+
+.slide-strategy-img .strategy-item {
+    background: var(--bg-primary);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.slide-strategy-img .strategy-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--accent);
+}
+
+.slide-strategy-img .strategy-item:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    transform: translateY(-4px);
+}
+
+.slide-strategy-img .strategy-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.slide-strategy-img .strategy-number { font-size: 24px; }
+
+.slide-strategy-img .strategy-content {
+    padding: 24px;
+    flex: 1;
+}
+
+.slide-strategy-img .strategy-tag {
+    display: inline-block;
+    background: var(--accent-light);
+    color: var(--accent);
+    padding: 4px 12px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+.slide-strategy-img .strategy-title {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: var(--accent);
+}
+
+.slide-strategy-img .strategy-desc {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   24. 三期实施页 - 带图版（每个阶段配图）
+   ============================================ */
+.slide-phases-img .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-phases-img .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-phases-img .phases-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    flex: 1;
+}
+
+.slide-phases-img .phase-item {
+    background: var(--bg-primary);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.slide-phases-img .phase-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: var(--accent);
+    z-index: 1;
+}
+
+.slide-phases-img .phase-item:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.slide-phases-img .phase-image {
+    flex: 1;
+    min-height: 180px;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.slide-phases-img .phase-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: var(--accent);
+    color: white;
+    padding: 6px 16px;
+    font-size: 14px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.slide-phases-img .phase-content {
+    padding: 20px 24px;
+    flex: none;
+}
+
+.slide-phases-img .phase-title {
+    font-family: var(--font-title);
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.slide-phases-img .phase-time {
+    font-family: var(--font-english);
+    font-size: 14px;
+    color: var(--accent);
+    margin-bottom: 16px;
+}
+
+.slide-phases-img .phase-desc {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--text-secondary);
+}
+
+/* ============================================
+   25. 愿景页 - 全屏大图 + 文字叠加
+   ============================================ */
+.slide-vision {
+    position: relative;
+}
+
+.slide-vision .vision-bg {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.slide-vision .vision-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.6) 100%);
+}
+
+.slide-vision .slide-inner {
+    position: relative;
+    z-index: 1;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.slide-vision .vision-quote {
+    font-family: var(--font-title);
+    font-size: 64px;
+    font-weight: 300;
+    line-height: 1.5;
+    max-width: 1200px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.slide-vision .vision-source {
+    font-size: 20px;
+    margin-top: 40px;
+    opacity: 0.8;
+}
+
+/* ============================================
+   26. 功能分区页 - 左文右图（3:2 布局）
+   ============================================ */
+.slide-zoning .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-zoning .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-zoning .zoning-layout {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 40px;
+    flex: 1;
+}
+
+.slide-zoning .zoning-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.slide-zoning .zoning-item {
+    display: flex;
+    gap: 16px;
+    padding: 20px;
+    background: var(--bg-primary);
+    border-radius: 12px;
+    border-left: 4px solid var(--accent);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.slide-zoning .zoning-number {
+    font-family: var(--font-english);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--accent);
+    opacity: 0.4;
+    min-width: 36px;
+}
+
+.slide-zoning .zoning-content h4 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.slide-zoning .zoning-content p {
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.slide-zoning .zoning-image {
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 100%;
+    aspect-ratio: 4 / 3;
+}
+
+/* ============================================
+   27. 图片比例调整规范
+   ============================================ */
+
+/* 左文右图：横向 4:3 比例 */
+.image-4-3 {
+    aspect-ratio: 4 / 3;
+}
+
+/* 上文下图：增加图片高度（至少 50%）*/
+.slide-image-bottom .image-area {
+    min-height: 55%;
+}
+
+.slide-image-top .image-area {
+    min-height: 55%;
+}
+
+/* 双图并列：统一 4:3 或 1:1 */
+.slide-double-image .image-left,
+.slide-double-image .image-right {
+    aspect-ratio: 4 / 3;
+}
+
+/* 四图网格：统一 1:1 */
+.slide-quad-image .quad-item {
+    aspect-ratio: 1 / 1;
+}
+
+/* 通用占位图增加高度 */
+.image-placeholder-tall {
+    min-height: 400px;
+}
+
+/* ============================================
+   28. 规划目标页 - 丰满版
+   ============================================ */
+.slide-goals .slide-inner {
+    padding-top: 80px;
+}
+
+.slide-goals .title-page { font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  padding-bottom: 12px; }
+
+.slide-goals .goals-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    flex: 1;
+}
+
+.slide-goals .goals-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-content: center;
+}
+
+.slide-goals .metric-item {
+    background: var(--accent-light);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+}
+
+.slide-goals .metric-value {
+    font-family: var(--font-english);
+    font-size: 48px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.slide-goals .metric-unit {
+    font-size: 18px;
+    color: var(--accent);
+}
+
+.slide-goals .metric-label {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-top: 8px;
+}
+
+.slide-goals .goals-vision {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.slide-goals .vision-image {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--bg-secondary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-height: 300px;
+}
+
+.slide-goals .vision-text {
+    font-family: var(--font-title);
+    font-size: 24px;
+    text-align: center;
+    color: var(--text-primary);
+    padding: 20px;
+    background: var(--bg-primary);
+    border-radius: 12px;
+    border-left: 4px solid var(--accent);
+}
+
+
+/* ============================================
+   cover-bg + overlay
+   ============================================ */
+
+.slide-cover .cover-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.slide-cover .cover-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0.15) 70%);
+    z-index: 1;
+}
+
+.slide-cover.has-cover-bg .slide-inner {
+    position: relative;
+    z-index: 2;
+    justify-content: flex-end;
+    align-items: flex-start;
+    text-align: left;
+    padding: 0 80px 80px 80px;
+}
+
+.slide-cover.has-cover-bg .title-hero,
+.slide-cover.has-cover-bg .cover-subtitle,
+.slide-cover.has-cover-bg .subtitle,
+.slide-cover.has-cover-bg .meta-line {
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+
+.slide-cover.has-cover-bg .cover-badge {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.4);
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+.slide-cover:not(.has-cover-bg) .cover-bg,
+.slide-cover:not(.has-cover-bg) .cover-overlay {
+    display: none;
+}
+
+/* ai patch */
+div.slides-container > div.slide:nth-of-type(6) > div.slide-inner > div > div.data-grid:nth-of-type(1) {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 42%;
+  flex-shrink: 0;
+  align-content: stretch;
+  height: 100%;
+}
+
+div.slides-container > div.slide:nth-of-type(6) > div.slide-inner > div > div.data-grid:nth-of-type(1) .data-item { position: relative; }
+
+/* ai patch */
+.slides-container > .slide:nth-of-type(6) .data-grid:nth-of-type(1) .data-item:nth-of-type(6) {
+  margin-top: 20px;
+}
+
+/* ai patch */
+div.slides-container > div.slide:nth-of-type(6) > div.slide-inner > div > div.data-grid:nth-of-type(1) > div.data-item:nth-of-type(6) {
+    min-height: 171px;
+}
+
+/* ai patch */
+div.slides-container > div.slide:nth-of-type(28) > div.slide-inner .system-placeholder .image-placeholder {
+    min-height: 360px !important;
+}
+
+div.slides-container > div.slide:nth-of-type(28) > div.slide-inner .system-item {
+    display: flex;
+    flex-direction: column;
+}
+
+div.slides-container > div.slide:nth-of-type(28) > div.slide-inner .system-placeholder {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+div.slides-container > div.slide:nth-of-type(28) > div.slide-inner .system-placeholder .image-placeholder {
+    min-height: 360px !important;
+    flex: 1;
+}
+
+/* ai patch */
+.phase-item .phase-image.image-placeholder { padding: 40px 15px; }
+
+/* ai patch */
+div.slides-container > div.slide:nth-of-type(27) > div.slide-inner > div > div:nth-of-type(1) > div.card:nth-of-type(1) {
+    padding: 12px 20px 42px 20px;
+}
+</style>
+</head>
+<body class="heading-underline card-topaccent metric-tinted hero-gradient ph-gradient layout-alt">
+    <div class="slides-container">
+
+        <!-- p01 封面 -->
+        <div class="slide slide-cover has-cover-bg" data-page="01">
+            <img class="cover-bg" src="https://pre.ai.d5render.com/co-design/image-generate/text-2-img/2049442534634598400.png" alt="">
+            <div class="cover-overlay"></div>
+            <div class="slide-inner">
+                <div class="cover-badge">历史街区保护更新 · 方案汇报</div>
+                <h1 class="title-hero">南头古城历史文化街区保护更新</h1>
+                <p class="cover-subtitle">粤东首府 · 港澳源头 | 守护记忆，激活未来</p>
+                <div class="meta-line">
+                    <span>CoDesign 城市更新研究组</span>
+                    <span>2024年4月</span>
+                    <span>深圳市南山区政府 / 城市更新局</span>
+                </div>
+            </div>
+            <span class="slide-number">01</span>
+        </div>
+
+        <!-- p02 目录 -->
+        <div class="slide slide-toc" data-page="02">
+            <div class="slide-inner">
+                <div class="toc-left">
+                    <h2 class="toc-title">目录</h2>
+                    <p class="toc-subtitle">CONTENTS</p>
+                </div>
+                <div class="toc-list">
+                    <div class="toc-item"><span class="toc-number">01</span><span class="toc-text">项目背景与价值评估</span><span class="toc-en">PROJECT BACKGROUND & VALUE ASSESSMENT</span></div>
+                    <div class="toc-item"><span class="toc-number">02</span><span class="toc-text">现状诊断与核心痛点</span><span class="toc-en">DIAGNOSIS & CORE PAIN POINTS</span></div>
+                    <div class="toc-item"><span class="toc-number">03</span><span class="toc-text">标杆案例与策略启示</span><span class="toc-en">BENCHMARKING & STRATEGIC INSIGHTS</span></div>
+                    <div class="toc-item"><span class="toc-number">04</span><span class="toc-text">总体设计策略与愿景</span><span class="toc-en">OVERALL STRATEGY & VISION</span></div>
+                    <div class="toc-item"><span class="toc-number">05</span><span class="toc-text">概念方案与空间规划</span><span class="toc-en">CONCEPTUAL SCHEME & SPATIAL PLANNING</span></div>
+                    <div class="toc-item"><span class="toc-number">06</span><span class="toc-text">保护性开发与实施保障</span><span class="toc-en">PROTECTIVE DEVELOPMENT & IMPLEMENTATION</span></div>
+                </div>
+            </div>
+            <span class="slide-number">02</span>
+        </div>
+
+        <!-- p03 章节 项目背景 -->
+        <div class="slide slide-section" data-page="03">
+            <div class="slide-inner">
+                <h2 class="title-section">项目背景与价值评估</h2>
+                <p class="section-en">PROJECT BACKGROUND & VALUE ASSESSMENT</p>
+                <span class="number-large">01</span>
+            </div>
+            <span class="slide-number">03</span>
+        </div>
+
+        <!-- p04 1.1 区域能级 two-col -->
+        <div class="slide" data-page="04">
+            <div class="slide-inner">
+                <h2 class="title-page">区域能级：深港文化之根</h2>
+
+                <div class="summary-bar"><p>南头古城作为深圳城市发展的原点，承载了1700年的建城史，是粤港澳大湾区重要的文化发祥地与历史坐标。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">战略位点</div>
+                                <h4>深港文化源头</h4>
+                                <p>作为历代郡县治所，见证了深港两地同根同源的历史脉络，是区域文化认同的核心载体。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">区位优势</div>
+                                <h4>南山核心腹地</h4>
+                                <p>位于南山中心区，周边环绕高新科技园与行政中心，具备极高的文化溢出与商业转化潜力。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">文化名片</div>
+                                <h4>城市历史地标</h4>
+                                <p>深圳现存规模最大的历史文化街区，是展示深圳从“古城”到“特区”跨越式发展的窗口。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="chart-container" id="chart-radar-01" style="min-height:450px"></div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">04</span>
+        </div>
+
+        <!-- p05 1.2 历史沿革 slide-timeline-img -->
+        <div class="slide slide-timeline-img" data-page="05">
+            <div class="slide-inner">
+                <h2 class="title-page">历史沿革：三重城脉层积</h2>
+                <div class="timeline-grid">
+                    <div class="timeline-item">
+                        <div class="timeline-image image-placeholder" style="min-height:200px">
+                            <span class="placeholder-label">东晋郡治时期</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">331年</div>
+                            <div class="timeline-title">东官郡治设立</div>
+                            <div class="timeline-desc">东晋咸和六年，设立东官郡，南头成为区域政治中心。作为海防要塞，开启了长达千年的建城史，奠定了古城最初的地理坐标与军事防御格局。</div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-image image-placeholder" style="min-height:200px">
+                            <span class="placeholder-label">明清新安县府</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">1573年</div>
+                            <div class="timeline-title">新安县建县</div>
+                            <div class="timeline-desc">明万历元年，正式设立新安县，县治设于南头。古城规模扩大，形成了完整的衙署、庙宇、书院等公共建筑体系，成为深港地区的行政与文化中枢。</div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-image image-placeholder" style="min-height:200px">
+                            <span class="placeholder-label">城中村发展期</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">1980s</div>
+                            <div class="timeline-title">特区建设与城中村化</div>
+                            <div class="timeline-desc">随着深圳特区成立，古城周边快速城市化。大量自建房涌现，历史肌理被高密度建筑覆盖，形成了“城中有村、村中有城”的复杂共生形态。</div>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-image image-placeholder" style="min-height:200px">
+                            <span class="placeholder-label">保护更新时期</span>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-year">2019年-至今</div>
+                            <div class="timeline-title">微更新与文化活化</div>
+                            <div class="timeline-desc">启动“南头实验”，通过微改造手法，保留历史层积，引入创意产业与艺术展览，探索历史街区与城中村共生的可持续发展路径。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">05</span>
+        </div>
+
+        <!-- p06 1.3 政策导向 两栏：左 2×3 指标卡 + 右 ECharts 图 -->
+        <div class="slide" data-page="06">
+            <div class="slide-inner">
+                <h2 class="title-page">数据概览：古城现状基底</h2>
+                <div style="display:flex; gap:24px; flex:1; min-height:0; overflow:hidden;">
+                    <div style="display:flex; flex-direction:column; gap:10px; width:42%; height:100%;">
+                        <div style="display:flex; gap:10px; flex:1;">
+                            <div class="data-item" style="flex:1; padding:12px 10px; background:var(--accent-light); border-radius:8px; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="data-value" style="font-size:22px;">1700<span class="data-unit" style="font-size:14px;">年</span></div>
+                                <div class="data-label" style="font-size:13px;">建城历史</div>
+                            </div>
+                            <div class="data-item" style="flex:1; padding:12px 10px; background:var(--accent-light); border-radius:8px; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="data-value" style="font-size:22px;">38.5<span class="data-unit" style="font-size:14px;">万㎡</span></div>
+                                <div class="data-label" style="font-size:13px;">总建筑面积</div>
+                            </div>
+                        </div>
+                        <div style="display:flex; gap:10px; flex:1;">
+                            <div class="data-item" style="flex:1; padding:12px 10px; background:var(--accent-light); border-radius:8px; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="data-value" style="font-size:22px;">1000<span class="data-unit" style="font-size:14px;">余栋</span></div>
+                                <div class="data-label" style="font-size:13px;">现有建筑数量</div>
+                            </div>
+                            <div class="data-item" style="flex:1; padding:12px 10px; background:var(--accent-light); border-radius:8px; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="data-value" style="font-size:22px;">40<span class="data-unit" style="font-size:14px;">处</span></div>
+                                <div class="data-label" style="font-size:13px;">历史建筑/遗迹</div>
+                            </div>
+                        </div>
+                        <div style="display:flex; gap:10px; flex:1;">
+                            <div class="data-item" style="flex:1; padding:12px 10px; background:var(--accent-light); border-radius:8px; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="data-value" style="font-size:22px;">3<span class="data-unit" style="font-size:14px;">万</span></div>
+                                <div class="data-label" style="font-size:13px;">常住人口</div>
+                            </div>
+                            <div class="data-item" style="flex:1; padding:12px 10px; background:var(--accent-light); border-radius:8px; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="data-value" style="font-size:22px;">85<span class="data-unit" style="font-size:14px;">%</span></div>
+                                <div class="data-label" style="font-size:13px;">建筑密度</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chart-container" id="chart-bar-02" style="flex:1; min-height:0;"></div>
+                </div>
+            </div>
+            <span class="slide-number">06</span>
+        </div>
+
+        <!-- p07 1.4 核心判断 slide-statement 横幅 -->
+        <div class="slide slide-statement" data-page="07">
+            <div class="slide-inner">
+                <div class="quote-banner">
+                    <div class="quote-mark">“</div>
+                    <p class="quote">南头古城不是一座凝固的博物馆，而是一部活着的城市编年史，保护的关键在于‘共生’。</p>
+                </div>
+            </div>
+            <span class="slide-number">07</span>
+        </div>
+
+        <!-- p08 章节 现状诊断 -->
+        <div class="slide slide-section" data-page="08">
+            <div class="slide-inner">
+                <h2 class="title-section">现状诊断与核心痛点</h2>
+                <p class="section-en">DIAGNOSIS & CORE PAIN POINTS</p>
+                <span class="number-large">02</span>
+            </div>
+            <span class="slide-number">08</span>
+        </div>
+
+        <!-- p09 2.1 two-col -->
+        <div class="slide" data-page="09">
+            <div class="slide-inner">
+                <h2 class="title-page">保护现状：风貌碎片化</h2>
+
+                <div class="summary-bar"><p>历史遗存被高密度城中村建筑包围，风貌呈现碎片化特征，保护与发展的矛盾依然突出。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">风貌冲突</div>
+                                <h4>新旧建筑混杂</h4>
+                                <p>传统岭南建筑与现代“握手楼”近距离并存，视觉景观缺乏统一性，历史氛围被稀释。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">遗存受损</div>
+                                <h4>保护压力巨大</h4>
+                                <p>部分文保单位周边环境杂乱，违章搭建侵蚀历史空间，修缮与维护资金缺口较大。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">肌理断裂</div>
+                                <h4>传统街巷萎缩</h4>
+                                <p>原有“十字主街”格局虽在，但支巷空间被挤占，历史空间逻辑难以被直观感知。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">📍</span>
+                            <span class="placeholder-label">现状风貌实景</span>
+                            <span class="placeholder-hint">展示古城门与周边高层建筑的强烈对比</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">09</span>
+        </div>
+
+        <!-- p10 2.2 two-col -->
+        <div class="slide" data-page="10">
+            <div class="slide-inner">
+                <h2 class="title-page">社会结构：社区空心化风险</h2>
+
+                <div class="summary-bar"><p>原住民外迁严重，租户群体流动性大，社区归属感较弱，传统文化传承面临断层。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">人口结构</div>
+                                <h4>高流动性租户</h4>
+                                <p>常住人口中90%以上为外来务工人员，对古城历史文化认同感不足，社区参与度低。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">文化流失</div>
+                                <h4>原住民外迁</h4>
+                                <p>由于居住条件落后，大量原住民选择外迁，导致本土生活习俗与非遗传承失去载体。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">老龄化</div>
+                                <h4>留守老人群体</h4>
+                                <p>留守原住民以老人为主，社区活力不足，缺乏吸引年轻人回归的文化与产业环境。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">📍</span>
+                            <span class="placeholder-label">社区生活写照</span>
+                            <span class="placeholder-hint">展示城中村狭窄巷道内的日常生活场景</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">10</span>
+        </div>
+
+        <!-- p11 2.3 two-col -->
+        <div class="slide" data-page="11">
+            <div class="slide-inner">
+                <h2 class="title-page">功能业态：活力分布不均</h2>
+                <div class="summary-bar"><p>主街过度商业化，而内部巷道活力不足，缺乏具有文化深度的体验型业态。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">业态单一</div>
+                                <h4>低端零售主导</h4>
+                                <p>改造前以低端餐饮、杂货店为主，缺乏文化创意与高端服务业态，附加值低。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">空间失衡</div>
+                                <h4>主街与巷道脱节</h4>
+                                <p>人流高度集中在南北主街，内部空间可达性差，导致“外热内冷”的活力格局。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">体验缺失</div>
+                                <h4>文化转化率低</h4>
+                                <p>丰富的历史资源尚未转化为可消费、可体验的文化产品，游客停留时间短。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">📍</span>
+                            <span class="placeholder-label">业态分布现状</span>
+                            <span class="placeholder-hint">展示主街繁华与支巷冷清的对比</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">11</span>
+        </div>
+
+        <!-- p12 2.4 two-col -->
+        <div class="slide" data-page="12">
+            <div class="slide-inner">
+                <h2 class="title-page">基础设施：安全隐患突出</h2>
+
+                <div class="summary-bar"><p>市政管网陈旧，消防通道受阻，公共空间匮乏，严重制约了古城的品质提升。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">消防安全</div>
+                                <h4>通道严重受阻</h4>
+                                <p>巷道狭窄且违章搭建多，消防车无法进入核心区，存在极大的火灾安全隐患。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">市政落后</div>
+                                <h4>管网超负荷</h4>
+                                <p>排水系统不畅，雨污未分流，电力设施老化，难以支撑现代商业与居住需求。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">环境品质</div>
+                                <h4>公共空间缺失</h4>
+                                <p>缺乏绿地与休闲广场，人均公共空间极低，环境卫生状况有待改善。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="image-placeholder">
+                            <span class="placeholder-icon">📍</span>
+                            <span class="placeholder-label">基础设施现状</span>
+                            <span class="placeholder-hint">展示杂乱的电线与狭窄的排水沟</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">12</span>
+        </div>
+
+        <!-- p13 2.5 slide-pain-img -->
+        <div class="slide slide-pain-img" data-page="13">
+            <div class="slide-inner">
+                <h2 class="title-page">核心痛点：五大矛盾交织</h2>
+                <div class="pain-grid">
+                    <div class="pain-item">
+                        <div class="pain-image image-placeholder" style="min-height:160px"><span class="placeholder-label">风貌冲突示意</span></div>
+                        <div class="pain-content">
+                            <div class="pain-icon">⚠</div>
+                            <div class="pain-title">风貌割裂</div>
+                            <div class="pain-desc">历史遗存与高密度城中村建筑的视觉冲突与空间挤压。</div>
+                        </div>
+                    </div>
+                    <div class="pain-item">
+                        <div class="pain-image image-placeholder" style="min-height:160px"><span class="placeholder-label">文化断层示意</span></div>
+                        <div class="pain-content">
+                            <div class="pain-icon">⚠</div>
+                            <div class="pain-title">文化断层</div>
+                            <div class="pain-desc">原住民外迁导致的本土文化流失与社区记忆消亡。</div>
+                        </div>
+                    </div>
+                    <div class="pain-item">
+                        <div class="pain-image image-placeholder" style="min-height:160px"><span class="placeholder-label">活力不均示意</span></div>
+                        <div class="pain-content">
+                            <div class="pain-icon">⚠</div>
+                            <div class="pain-title">活力失衡</div>
+                            <div class="pain-desc">主街过度商业化与内部巷道空心化的“外热内冷”局面。</div>
+                        </div>
+                    </div>
+                    <div class="pain-item">
+                        <div class="pain-image image-placeholder" style="min-height:160px"><span class="placeholder-label">安全隐患示意</span></div>
+                        <div class="pain-content">
+                            <div class="pain-icon">⚠</div>
+                            <div class="pain-title">安全瓶颈</div>
+                            <div class="pain-desc">消防通道不畅与市政设施老化带来的系统性安全风险。</div>
+                        </div>
+                    </div>
+                    <div class="pain-item">
+                        <div class="pain-image image-placeholder" style="min-height:160px"><span class="placeholder-label">机制缺失示意</span></div>
+                        <div class="pain-content">
+                            <div class="pain-icon">⚠</div>
+                            <div class="pain-title">共生难题</div>
+                            <div class="pain-desc">如何在保持城中村低成本优势的同时实现高品质更新。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">13</span>
+        </div>
+
+        <!-- p14 章节 标杆案例 -->
+        <div class="slide slide-section" data-page="14">
+            <div class="slide-inner">
+                <h2 class="title-section">标杆案例与策略启示</h2>
+                <p class="section-en">BENCHMARKING & STRATEGIC INSIGHTS</p>
+                <span class="number-large">03</span>
+            </div>
+            <span class="slide-number">14</span>
+        </div>
+
+        <!-- p15 3.1 案例一 slide-case-lr -->
+        <div class="slide slide-case-lr" data-page="15">
+            <div class="case-image image-placeholder">
+                <span class="placeholder-label">上海新天地实景</span>
+            </div>
+            <div class="case-content">
+                <div class="case-content-spacer"></div>
+                <span class="case-tag">石库门活化</span>
+                <h3 class="case-title">上海新天地</h3>
+                <p class="case-subtitle">Shanghai Xintiandi · 上海黄浦</p>
+                <div class="case-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">3万㎡</span>
+                        <span class="stat-label">改造面积</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">1999</span>
+                        <span class="stat-label">启动年份</span>
+                    </div>
+                </div>
+                <div class="case-body">
+                    <div class="case-para"><span class="para-label">改造前</span><p>典型的石库门里弄，居住拥挤，设施落后，面临拆迁压力。</p></div>
+                    <div class="case-para"><span class="para-label">核心做法</span><p>采用“整旧如旧”手法，保留建筑外壳，内部功能彻底现代化，引入高端餐饮与时尚零售。</p></div>
+                    <div class="case-para"><span class="para-label">量化成果</span><p>成为全球知名的城市名片，租金水平提升10倍以上，成功实现历史建筑商业化转型。</p></div>
+                    <div class="case-para"><span class="para-label">对本项目启发</span><p>历史建筑的活化需要精准的功能置换，通过高端业态带动区域价值提升。</p></div>
+                </div>
+            </div>
+            <span class="slide-number">15</span>
+        </div>
+
+        <!-- p16 3.1 案例二 slide-case-rl -->
+        <div class="slide slide-case-rl" data-page="16">
+            <div class="case-content">
+                <div class="case-content-spacer"></div>
+                <span class="case-tag">微更新实践</span>
+                <h3 class="case-title">广州永庆坊</h3>
+                <p class="case-subtitle">Yongqing Fang · 广州荔湾</p>
+                <div class="case-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">8000㎡</span>
+                        <span class="stat-label">一期面积</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">2016</span>
+                        <span class="stat-label">改造年份</span>
+                    </div>
+                </div>
+                <div class="case-body">
+                    <div class="case-para"><span class="para-label">改造前</span><p>老旧危房集中，基础设施极差，传统西关文化逐渐没落。</p></div>
+                    <div class="case-para"><span class="para-label">核心做法</span><p>坚持“微改造”原则，保留原有街巷肌理，引入文创办公、青年旅舍与非遗工作室。</p></div>
+                    <div class="case-para"><span class="para-label">量化成果</span><p>实现“老城市新活力”，成为网红打卡地，原住民居住环境得到显著改善。</p></div>
+                    <div class="case-para"><span class="para-label">对本项目启发</span><p>微更新应尊重原有社会网络，通过文化植入激发社区内生动力。</p></div>
+                </div>
+            </div>
+            <div class="case-image image-placeholder">
+                <span class="placeholder-label">广州永庆坊实景</span>
+            </div>
+            <span class="slide-number">16</span>
+        </div>
+
+        <!-- p17 3.1 案例三 slide-case-lr -->
+        <div class="slide slide-case-lr" data-page="17">
+            <div class="case-image image-placeholder">
+                <span class="placeholder-label">北京大栅栏实景</span>
+            </div>
+            <div class="case-content">
+                <div class="case-content-spacer"></div>
+                <span class="case-tag">软性更新</span>
+                <h3 class="case-title">北京大栅栏杨梅竹斜街</h3>
+                <p class="case-subtitle">Dashilar · 北京西城</p>
+                <div class="case-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">496m</span>
+                        <span class="stat-label">街道长度</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">2011</span>
+                        <span class="stat-label">启动年份</span>
+                    </div>
+                </div>
+                <div class="case-body">
+                    <div class="case-para"><span class="para-label">改造前</span><p>人口密度极高，大杂院环境恶劣，传统老字号经营困难。</p></div>
+                    <div class="case-para"><span class="para-label">核心做法</span><p>实施“节点激活”策略，通过设计周等文化事件引导，吸引独立设计师与书店入驻。</p></div>
+                    <div class="case-para"><span class="para-label">量化成果</span><p>保持了原汁原味的胡同生活气息，实现了文化引领下的渐进式更新。</p></div>
+                    <div class="case-para"><span class="para-label">对本项目启发</span><p>文化事件是激活历史街区的有效触媒，可实现低成本、高影响力的更新。</p></div>
+                </div>
+            </div>
+            <span class="slide-number">17</span>
+        </div>
+
+        <!-- p18 3.2 slide-strategy-img -->
+        <div class="slide slide-strategy-img" data-page="18">
+            <div class="slide-inner">
+                <h2 class="title-page">策略迁移：南头更新路径</h2>
+
+                <div class="strategy-grid">
+                    <div class="strategy-item" style="position:relative">
+                        <div class="strategy-image image-placeholder" style="min-height:200px">
+                            <span class="strategy-number">1</span>
+                            <span class="placeholder-label">点状激活示意</span>
+                        </div>
+                        <div class="strategy-content">
+                            <span class="strategy-tag">点状激活</span>
+                            <h3 class="strategy-title">针灸式微改造</h3>
+                            <p class="strategy-desc">不搞大拆大建，通过对关键节点的精准改造，带动周边环境的整体提升。</p>
+                        </div>
+                    </div>
+                    <div class="strategy-item" style="position:relative">
+                        <div class="strategy-image image-placeholder" style="min-height:200px">
+                            <span class="strategy-number">2</span>
+                            <span class="placeholder-label">文化叙事示意</span>
+                        </div>
+                        <div class="strategy-content">
+                            <span class="strategy-tag">文化叙事</span>
+                            <h3 class="strategy-title">历史场景重构</h3>
+                            <p class="strategy-desc">挖掘三重城脉故事，通过艺术介入与展览，将历史资源转化为可感知的文化体验。</p>
+                        </div>
+                    </div>
+                    <div class="strategy-item" style="position:relative">
+                        <div class="strategy-image image-placeholder" style="min-height:200px">
+                            <span class="strategy-number">3</span>
+                            <span class="placeholder-label">社区共生示意</span>
+                        </div>
+                        <div class="strategy-content">
+                            <span class="strategy-tag">社区共生</span>
+                            <h3 class="strategy-title">多元主体参与</h3>
+                            <p class="strategy-desc">建立政府引导、企业运营、居民参与的利益共同体，保留城中村的烟火气与多样性。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">18</span>
+        </div>
+
+        <!-- p19 章节 总体策略 -->
+        <div class="slide slide-section" data-page="19">
+            <div class="slide-inner">
+                <h2 class="title-section">总体设计策略与愿景</h2>
+                <p class="section-en">OVERALL STRATEGY & VISION</p>
+                <span class="number-large">04</span>
+            </div>
+            <span class="slide-number">19</span>
+        </div>
+
+        <!-- p20 4.1 五大策略 -->
+        <div class="slide" data-page="20">
+            <div class="slide-inner">
+                <h2 class="title-page">总体策略：五位一体共生模式</h2>
+
+                <div class="two-col" style="flex:1;">
+                    <div class="two-col-text">
+                        <div class="strategy-modules" style="display:flex; flex-direction:column; gap:8px; justify-content:space-between; height:100%;">
+                            <div class="strategy-module">
+                                <div class="strategy-number">01</div>
+                                <div class="strategy-text"><h4>保护优先：分级管控风貌</h4><p>对应风貌割裂痛点。建立分级保护体系，对文保建筑实施落架大修，对城中村建筑实施风貌协调整治。</p></div>
+                            </div>
+                            <div class="strategy-module">
+                                <div class="strategy-number">02</div>
+                                <div class="strategy-text"><h4>文脉活化：重构历史场景</h4><p>对应文化断层痛点。挖掘三重城脉故事，通过艺术介入与非遗工坊，让历史记忆在现代生活中复苏。</p></div>
+                            </div>
+                            <div class="strategy-module">
+                                <div class="strategy-number">03</div>
+                                <div class="strategy-text"><h4>功能植入：多元业态共生</h4><p>对应活力失衡痛点。引入创意办公、精品民宿与文化零售，构建“主街领航、巷道渗透”的活力网络。</p></div>
+                            </div>
+                            <div class="strategy-module">
+                                <div class="strategy-number">04</div>
+                                <div class="strategy-text"><h4>社区共生：保留烟火气息</h4><p>对应共生难题。实施渐进式更新，保留部分低成本居住空间，建立原住民利益共享机制，防止绅士化。</p></div>
+                            </div>
+                            <div class="strategy-module">
+                                <div class="strategy-number">05</div>
+                                <div class="strategy-text"><h4>系统提升：补齐安全短板</h4><p>对应安全瓶颈。打通消防环路，实施雨污分流与电力增容，全面提升古城市政承载力与安全等级。</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="chart-container" id="chart-radar-03" style="min-height:100%"></div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">20</span>
+        </div>
+
+        <!-- p21 4.2 two-col content-list -->
+        <div class="slide" data-page="21">
+            <div class="slide-inner">
+                <h2 class="title-page">核心策略：针灸式微改造</h2>
+
+                <div class="summary-bar"><p>不搞大拆大建，通过对关键空间节点的精准介入，实现“以点带面”的整体环境提升。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">节点激活</div>
+                                <h4>口袋公园植入</h4>
+                                <p>利用拆违腾退空间，植入小型绿地与公共艺术装置，为高密度社区提供呼吸空间。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">立面整治</div>
+                                <h4>消隐与点睛</h4>
+                                <p>对杂乱立面进行清理消隐，对具有历史特征的细部进行点睛式修复，重塑街巷美学。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">艺术介入</div>
+                                <h4>城市策展触媒</h4>
+                                <p>将古城作为无边界博物馆，通过持续的艺术展览与文化事件，吸引多元人群流入。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual" style="justify-content:center;">
+                        <div style="width:100%; aspect-ratio:16/9; overflow:hidden; position:relative; border-radius:8px;">
+                            <img src="https://pre.ai.d5render.com/co-design/image-generate/text-2-img/2049442534647181312.png" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <div class="image-placeholder" style="display:none; width:100%; height:100%; min-height:300px; position:absolute; top:0; left:0;">
+                                <span class="placeholder-label">改造策略意向</span>
+                                <span class="placeholder-hint">展示微更新手法下的新旧共生场景</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">21</span>
+        </div>
+
+        <!-- p22 4.3 two-col content-list -->
+        <div class="slide" data-page="22">
+            <div class="slide-inner">
+                <h2 class="title-page">文脉传承：历史场景的当代转译</h2>
+
+                <div class="summary-bar"><p>通过空间叙事手法，将南头1700年的历史碎片串联成可感知的文化游径。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">叙事路径</div>
+                                <h4>三重城脉游径</h4>
+                                <p>设计串联郡治遗址、县府衙署与城中村记忆的特色游线，实现跨时空的文化对话。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">非遗活化</div>
+                                <h4>匠人坊与工作室</h4>
+                                <p>引入岭南传统手工艺人，建立前店后坊的活化模式，让非遗文化在商业中获得新生。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">数字赋能</div>
+                                <h4>智慧古城导览</h4>
+                                <p>利用AR/VR技术还原消失的历史建筑，为游客提供沉浸式的历史增强现实体验。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="image-placeholder">
+                            <span class="placeholder-label">文化活化场景</span>
+                            <span class="placeholder-hint">展示历史建筑内的现代艺术展览</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">22</span>
+        </div>
+
+        <!-- p23 4.4 愿景页 slide-vision -->
+        <div class="slide slide-vision" data-page="23">
+            <div class="slide-inner" style="position:relative; padding:0;">
+                <div class="vision-bg" style="position:absolute; inset:0; z-index:0; overflow:hidden;">
+                    <img src="https://pre.ai.d5render.com/co-design/image-generate/text-2-img/2049442534617821184.png" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                    <div class="image-placeholder" style="display:none; position:absolute; inset:0; border-radius:0; border:0;">
+                        <span class="placeholder-label">古城未来愿景</span>
+                    </div>
+                </div>
+                <p class="vision-quote">让南头古城成为‘活着的’历史，让每一个人都能在这里找到深圳的根与魂。</p>
+                <p class="vision-source">—— 南头古城保护更新愿景</p>
+            </div>
+            <span class="slide-number">23</span>
+        </div>
+
+        <!-- p24 章节 概念方案 -->
+        <div class="slide slide-section" data-page="24">
+            <div class="slide-inner">
+                <h2 class="title-section">概念方案与空间规划</h2>
+                <p class="section-en">CONCEPTUAL SCHEME & SPATIAL PLANNING</p>
+                <span class="number-large">05</span>
+            </div>
+            <span class="slide-number">24</span>
+        </div>
+
+        <!-- p25 5.1 two-col content-list -->
+        <div class="slide" data-page="25">
+            <div class="slide-inner">
+                <h2 class="title-page">总平面规划：一轴两心多点</h2>
+                <div class="summary-bar"><p>延续“十字主街”历史骨架，构建以文化展示与创意生活为核心的多元空间格局。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">空间骨架</div>
+                                <h4>十字主街领航</h4>
+                                <p>强化南北文化轴与东西生活轴，作为古城活力的主动脉，串联核心历史节点。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">核心驱动</div>
+                                <h4>双心联动发展</h4>
+                                <p>打造南门历史文化核心与北门创意生活核心，形成南北呼应的活力引擎。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">多点激活</div>
+                                <h4>社区微中心</h4>
+                                <p>在巷道深处布局多个社区口袋公园与文化驿站，实现全域活力的渗透与均衡。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="image-placeholder">
+                            <span class="placeholder-label">总平面规划图</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">25</span>
+        </div>
+
+        <!-- p26 5.2 two-col content-list -->
+        <div class="slide" data-page="26">
+            <div class="slide-inner">
+                <h2 class="title-page">空间结构：古今交织的共生网络</h2>
+
+                <div class="summary-bar"><p>通过“三重城脉”的叠加与整合，形成历史遗存、城中村肌理与现代功能交织的复杂网络。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">历史层积</div>
+                                <h4>遗址公园体系</h4>
+                                <p>对重要考古遗址实施原址保护，通过景观化处理形成开放的历史教育空间。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">肌理保留</div>
+                                <h4>城中村有机更新</h4>
+                                <p>保留城中村高密度的空间特质，通过局部“抽疏”改善通风采光与公共空间。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">功能叠加</div>
+                                <h4>垂直城市社区</h4>
+                                <p>鼓励建筑功能的垂直混合，底层商业、中层办公、高层居住，提升土地利用效率。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual" style="justify-content:center;">
+                        <div style="width:100%; aspect-ratio:16/9; overflow:hidden; position:relative; border-radius:8px;">
+                            <img src="https://pre.ai.d5render.com/co-design/image-generate/text-2-img/2049442534617821185.png" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+                            <div class="image-placeholder" style="display:none; width:100%; height:100%; min-height:300px; position:absolute; top:0; left:0;">
+                                <span class="placeholder-label">空间结构分析</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">26</span>
+        </div>
+
+        <!-- p27 5.3 功能分区 card摘要 + 2列分区卡网格(D1-D6) + 右图 -->
+        <div class="slide" data-page="27">
+            <div class="slide-inner">
+                <h2 class="title-page">功能分区：多元融合的活力版图</h2>
+
+                <div style="display:flex; gap:24px; flex:1; min-height:0;">
+                    <div style="display:flex; flex-direction:column; width:42%; height:100%; gap:14px;">
+                        <div class="zone-summary-card">
+                            <p class="zone-para"><strong>历史文化展示区</strong>&nbsp;以文保单位为核心，展示古城千年历史。</p>
+                            <p class="zone-para"><strong>创意办公与设计区</strong>&nbsp;引入设计工作室，打造南山创意高地。</p>
+                            <p class="zone-para"><strong>特色商业体验区</strong>&nbsp;主街两侧布局文创零售与主题餐饮。</p>
+                            <p class="zone-para"><strong>原住民居住保留区</strong>&nbsp;保留本土生活气息，实施居住品质提升。</p>
+                            <p class="zone-para"><strong>公共配套与绿地区</strong>&nbsp;补齐基础设施短板，提升环境品质。</p>
+                            <p class="zone-para"><strong></strong>&nbsp;</p>
+                        </div>
+                        <div class="zone-grid">
+                            <div class="zone-card">
+                                <div class="zone-card-label">历史文化展示区</div>
+                                <div class="zone-card-value">25%</div>
+                            </div>
+                            <div class="zone-card">
+                                <div class="zone-card-label">创意办公与设计区</div>
+                                <div class="zone-card-value">30%</div>
+                            </div>
+                            <div class="zone-card">
+                                <div class="zone-card-label">特色商业体验区</div>
+                                <div class="zone-card-value">20%</div>
+                            </div>
+                            <div class="zone-card">
+                                <div class="zone-card-label">原住民居住保留区</div>
+                                <div class="zone-card-value">15%</div>
+                            </div>
+                            <div class="zone-card">
+                                <div class="zone-card-label">公共配套与绿地区</div>
+                                <div class="zone-card-value">10%</div>
+                            </div>
+                            <div class="zone-card">
+                                <div class="zone-card-label"></div>
+                                <div class="zone-card-value"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-placeholder" style="flex:1; min-height:0;">
+                        <div class="placeholder-icon">🏙️</div>
+                        <div class="placeholder-label">功能分区示意图</div>
+                        <div class="placeholder-hint">功能布局 / 分区规划</div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">27</span>
+        </div>
+
+        <!-- p28 5.4 system-grid -->
+        <div class="slide" data-page="28">
+            <div class="slide-inner">
+                <h2 class="title-page">三大系统：支撑高品质更新</h2>
+
+                <div class="system-grid">
+                    <div class="system-item">
+                        <div class="system-header">
+                            <span class="system-icon">◇</span>
+                            <h3 class="system-title">慢行交通系统</h3>
+                        </div>
+                        <div class="system-content">实施“人车分流”，外围设置集中停车库，内部打造全步行化的历史街巷体验。</div>
+                        <div class="system-placeholder"><div class="image-placeholder" style="min-height:180px"><span class="placeholder-label">慢行系统示意</span></div></div>
+                    </div>
+                    <div class="system-item">
+                        <div class="system-header">
+                            <span class="system-icon">◇</span>
+                            <h3 class="system-title">绿色景观系统</h3>
+                        </div>
+                        <div class="system-content">构建“环城绿带+内部口袋公园”的生态网络，提升古城的微气候与景观品质。</div>
+                        <div class="system-placeholder"><div class="image-placeholder" style="min-height:180px"><span class="placeholder-label">景观系统示意</span></div></div>
+                    </div>
+                    <div class="system-item">
+                        <div class="system-header">
+                            <span class="system-icon">◇</span>
+                            <h3 class="system-title">智慧市政系统</h3>
+                        </div>
+                        <div class="system-content">实施雨污分流、电力增容与5G覆盖，打造智慧古城管理平台，提升运营效率。</div>
+                        <div class="system-placeholder"><div class="image-placeholder" style="min-height:180px"><span class="placeholder-label">市政系统示意</span></div></div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">28</span>
+        </div>
+
+        <!-- p29 5.5 multi-image grid (quad) -->
+        <div class="slide slide-quad-image" data-page="29">
+            <div class="slide-inner">
+            <div class="quad-item image-placeholder" style="position:relative;">
+                <span class="placeholder-label" style="position:absolute; bottom:20px; left:20px; z-index:1;">南门广场节点</span>
+            </div>
+            <div class="quad-item image-placeholder" style="position:relative;">
+                <span class="placeholder-label" style="position:absolute; bottom:20px; left:20px; z-index:1;">十字街商业场景</span>
+            </div>
+            <div class="quad-item image-placeholder" style="position:relative;">
+                <span class="placeholder-label" style="position:absolute; bottom:20px; left:20px; z-index:1;">创意办公中庭</span>
+            </div>
+            <div class="quad-item image-placeholder" style="position:relative;">
+                <span class="placeholder-label" style="position:absolute; bottom:20px; left:20px; z-index:1;">社区口袋公园</span>
+            </div>
+            </div>
+            <span class="slide-number">29</span>
+        </div>
+
+        <!-- p30 5.6 slide-compare-images -->
+        <div class="slide slide-compare-images" data-page="30">
+            <div class="slide-inner">
+            <div class="compare-side">
+                <span class="compare-side-label">BEFORE</span>
+                <div class="compare-side-image image-placeholder" style="flex:1; min-height:0">
+                    <span class="placeholder-label">现状杂乱的城中村街道</span>
+                </div>
+                <div class="compare-side-caption">电线乱拉、路面破损、缺乏公共空间</div>
+            </div>
+            <div class="compare-side">
+                <span class="compare-side-label">AFTER</span>
+                <div class="compare-side-image image-placeholder" style="flex:1; min-height:0">
+                    <span class="placeholder-label">改造后的文化创意街巷</span>
+                </div>
+                <div class="compare-side-caption">管线入地、铺装更新、植入艺术装置与绿化</div>
+            </div>
+            </div>
+            <span class="slide-number">30</span>
+        </div>
+
+        <!-- p31 章节 实施保障 -->
+        <div class="slide slide-section" data-page="31">
+            <div class="slide-inner">
+                <h2 class="title-section">保护性开发与实施保障</h2>
+                <p class="section-en">PROTECTIVE DEVELOPMENT & IMPLEMENTATION</p>
+                <span class="number-large">06</span>
+            </div>
+            <span class="slide-number">31</span>
+        </div>
+
+        <!-- p32 6.1 slide-phases-img -->
+        <div class="slide slide-phases-img" data-page="32">
+            <div class="slide-inner">
+                <h2 class="title-page">分期实施：渐进式更新路径</h2>
+
+
+                <div class="phases-grid">
+                    <div class="phase-item">
+                        <div class="phase-image image-placeholder">
+                            <span class="phase-badge">第一期</span>
+                            <span class="placeholder-label">一期抢救保护示意</span>
+                        </div>
+                        <div class="phase-content">
+                            <h3 class="phase-title">抢救保护与环境整治</h3>
+                            <p class="phase-time">2024-2025</p>
+                            <p class="phase-desc">重点实施文保单位修缮、违建拆除、消防通道打通及主街环境提升，树立更新标杆。</p>
+                        </div>
+                    </div>
+                    <div class="phase-item">
+                        <div class="phase-image image-placeholder">
+                            <span class="phase-badge">第二期</span>
+                            <span class="placeholder-label">二期活化示范示意</span>
+                        </div>
+                        <div class="phase-content">
+                            <h3 class="phase-title">功能活化与业态引入</h3>
+                            <p class="phase-time">2025-2026</p>
+                            <p class="phase-desc">启动创意办公区与精品民宿建设，引入首批核心业态，举办大型文化事件激活人气。</p>
+                        </div>
+                    </div>
+                    <div class="phase-item">
+                        <div class="phase-image image-placeholder">
+                            <span class="phase-badge">第三期</span>
+                            <span class="placeholder-label">三期全域提升示意</span>
+                        </div>
+                        <div class="phase-content">
+                            <h3 class="phase-title">社区共生与全域提升</h3>
+                            <p class="phase-time">2026-2027</p>
+                            <p class="phase-desc">全面推进内部巷道整治与原住民居住提升，完善智慧管理平台，实现长效运营。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">32</span>
+        </div>
+
+        <!-- p33 6.2 招商运营 two-col -->
+        <div class="slide" data-page="33">
+            <div class="slide-inner">
+                <h2 class="title-page">招商运营：多元主体共治共享</h2>
+
+                <div class="summary-bar"><p>建立“政府引导、企业主体、居民参与”的运营模式，确保古城的社会与经济可持续发展。</p></div>
+                <div class="two-col">
+                    <div class="two-col-text">
+                        <div class="content-list">
+                            <div class="content-item">
+                                <div class="item-tag">投资模式</div>
+                                <h4>政府与社会资本合作</h4>
+                                <p>通过PPP或特许经营模式，引入实力开发商进行统一规划、建设与运营，政府负责监管与政策支持。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">招商策略</div>
+                                <h4>首店经济与文化定制</h4>
+                                <p>优先引入具有文化原创力的品牌首店，鼓励商户进行“一店一色”的定制化设计，避免千店一面。</p>
+                            </div>
+                            <div class="content-item">
+                                <div class="item-tag">运营模式</div>
+                                <h4>专业化管家式服务</h4>
+                                <p>成立古城运营管理公司，提供统一的物业管理、品牌推广与活动策划，降低商户运营成本。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="two-col-visual">
+                        <div class="chart-container" id="chart-funnel-p33" style="flex:1; min-height:0;"></div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">33</span>
+        </div>
+
+        <!-- p34 6.3 运营机制 goals-layout -->
+        <div class="slide" data-page="34">
+            <div class="slide-inner">
+                <h2 class="title-page">保障机制：守护古城长效活力</h2>
+                <div class="goals-layout">
+                    <div class="goals-left">
+                        <div class="goals-vision"><p>通过政策创新与社区营造，平衡各方利益，确保古城在更新过程中不失掉“人情味”与“烟火气”。</p></div>
+                        <div class="goals-grid">
+                            <div class="goal-item"><div class="goal-value">30%+</div><div class="goal-label">原住民保留率</div></div>
+                            <div class="goal-item"><div class="goal-value">100%</div><div class="goal-label">文保修缮合格率</div></div>
+                            <div class="goal-item"><div class="goal-value">5000+</div><div class="goal-label">新增就业岗位</div></div>
+                            <div class="goal-item"><div class="goal-value">智慧化</div><div class="goal-label">管理覆盖率</div></div>
+                            <div class="goal-item"><div class="goal-value">多元化</div><div class="goal-label">社区参与机制</div></div>
+                            <div class="goal-item"><div class="goal-value">可持续</div><div class="goal-label">商业运营模式</div></div>
+                        </div>
+                    </div>
+                    <div class="goals-right">
+                        <div class="image-placeholder" style="flex:1; min-height:0;">
+                            <div class="placeholder-icon">🤝</div>
+                            <div class="placeholder-label">运营机制示意图</div>
+                            <div class="placeholder-hint">参与架构 / 运营模式</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <span class="slide-number">34</span>
+        </div>
+
+        <!-- p35 结束页 -->
+        <div class="slide slide-end" data-page="35">
+            <div class="slide-inner">
+                <div class="thanks">谢谢观看</div>
+                <p class="vision">守护记忆，激活未来 —— 让南头古城重焕新生</p>
+                <div class="end-line"></div>
+            </div>
+            <span class="slide-number">35</span>
+        </div>
+
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        if (typeof echarts === 'undefined') return;
+
+        var root = document.documentElement;
+        var cs = getComputedStyle(root);
+        var accent = cs.getPropertyValue('--color-accent').trim() || '#457b9d';
+        var accentLight = cs.getPropertyValue('--accent-light').trim() || '#e3eff6';
+        var bgAlt = cs.getPropertyValue('--bg-alt').trim() || '#f2f6f9';
+
+        // p04 区域能级 — 雷达图
+        var el1 = document.getElementById('chart-radar-01');
+        if (el1) {
+            var c1 = echarts.init(el1);
+            c1.setOption({
+                color: [accent],
+                radar: {
+                    indicator: [
+                        { name: '历史价值', max: 100 },
+                        { name: '文化底蕴', max: 100 },
+                        { name: '区位能级', max: 100 },
+                        { name: '交通便捷', max: 100 },
+                        { name: '商业潜力', max: 100 },
+                        { name: '政策支持', max: 100 }
+                    ],
+                    radius: '65%',
+                    axisName: { color: '#5a6c7d', fontSize: 12 },
+                    splitArea: { areaStyle: { color: [bgAlt, accentLight] } }
+                },
+                series: [{
+                    type: 'radar',
+                    data: [{
+                        value: [95, 92, 88, 85, 82, 90],
+                        name: '南头古城综合价值评估',
+                        areaStyle: { opacity: 0.3 },
+                        lineStyle: { width: 2 }
+                    }]
+                }]
+            });
+        }
+
+        // p06 政策导向 — 堆叠柱状图
+        var el2 = document.getElementById('chart-bar-02');
+        if (el2) {
+            var c2 = echarts.init(el2);
+            c2.setOption({
+                color: [accent, accentLight, bgAlt, '#cddbe6'],
+                tooltip: { trigger: 'axis' },
+                legend: { bottom: 0, textStyle: { fontSize: 11 } },
+                grid: { top: 40, right: 20, bottom: 60, left: 60 },
+                xAxis: {
+                    type: 'category',
+                    data: ['2020', '2021', '2022', '2023', '2024E'],
+                    axisLabel: { fontSize: 11, color: '#5a6c7d' }
+                },
+                yAxis: {
+                    type: 'value',
+                    name: '年度游客量/万人次',
+                    axisLabel: { fontSize: 11, color: '#5a6c7d' }
+                },
+                series: [
+                    { name: '文化观光', type: 'bar', stack: 'total', data: [50,80,120,200,350] },
+                    { name: '创意消费', type: 'bar', stack: 'total', data: [20,40,70,150,280] },
+                    { name: '社区生活', type: 'bar', stack: 'total', data: [100,100,100,110,120] },
+                    { name: '艺术展览', type: 'bar', stack: 'total', data: [10,30,50,100,180] }
+                ]
+            });
+        }
+
+        // p33 招商运营 — 漏斗图
+        var elFunnel = document.getElementById('chart-funnel-p33');
+        if (elFunnel) {
+            var cFunnel = echarts.init(elFunnel);
+            cFunnel.setOption({
+                color: [accent, accentLight, bgAlt, '#cddbe6'],
+                tooltip: { trigger: 'item', formatter: '{b}: {c}' },
+                series: [{
+                    type: 'funnel',
+                    left: '10%',
+                    top: 30,
+                    bottom: 30,
+                    width: '80%',
+                    min: 0,
+                    max: 100,
+                    minSize: '20%',
+                    maxSize: '100%',
+                    sort: 'descending',
+                    gap: 6,
+                    label: { show: true, position: 'inside', fontSize: 13, color: '#fff', fontWeight: 500 },
+                    labelLine: { show: false },
+                    itemStyle: { borderColor: '#fff', borderWidth: 1 },
+                    data: [
+                        { value: 100, name: '品牌筛选' },
+                        { value: 70, name: '深度洽谈' },
+                        { value: 40, name: '方案评审' },
+                        { value: 20, name: '签约入驻' }
+                    ]
+                }]
+            });
+        }
+
+        // p20 五大策略 — 双层雷达图（改造前后对比）
+        var el3 = document.getElementById('chart-radar-03');
+        if (el3) {
+            var c3 = echarts.init(el3);
+            c3.setOption({
+                color: ['#dc3545', accent],
+                legend: { bottom: 0, data: ['改造前', '改造后'], textStyle: { fontSize: 11 } },
+                radar: {
+                    indicator: [
+                        { name: '风貌完整度', max: 100 },
+                        { name: '文化活力', max: 100 },
+                        { name: '社区参与', max: 100 },
+                        { name: '安全指数', max: 100 },
+                        { name: '经济效益', max: 100 }
+                    ],
+                    radius: '60%',
+                    axisName: { color: '#5a6c7d', fontSize: 12 },
+                    splitArea: { areaStyle: { color: [bgAlt, accentLight] } }
+                },
+                series: [{
+                    type: 'radar',
+                    data: [
+                        {
+                            value: [35,40,30,25,45],
+                            name: '改造前',
+                            lineStyle: { type: 'dashed' },
+                            areaStyle: { opacity: 0.1 }
+                        },
+                        {
+                            value: [85,92,80,95,88],
+                            name: '改造后',
+                            areaStyle: { opacity: 0.3 },
+                            lineStyle: { width: 2 }
+                        }
+                    ]
+                }]
+            });
+        }
+    });
+
+    window.addEventListener('resize', function() {
+        if (typeof echarts !== 'undefined') {
+            document.querySelectorAll('[id^="chart-"]').forEach(function(el) {
+                var chart = echarts.getInstanceByDom(el);
+                if (chart) chart.resize();
+            });
+        }
+    });
+    </script>
+
+</body>
+</html>
